@@ -1,0 +1,417 @@
+{
+  "fetchedAt": "2026-12-01T10:32:15.852Z",
+  "sources": {
+    "transportCanada": {
+      "name": "Transport Canada - EV Dashboard",
+      "lastRefreshed": "2026-12-01T10:32:15.852Z",
+      "ok": true,
+      "error": null
+    },
+    "afdc": {
+      "name": "US DOE AFDC - Public EV charging (Canada)",
+      "lastRefreshed": "2026-12-01T10:32:15.852Z",
+      "ok": true,
+      "error": null
+    }
+  },
+  "kpis": {
+    "totalEvs": 1134794,
+    "bevs": 798499,
+    "phevs": 335935,
+    "totalChargers": 40119,
+    "evPerCharger": 27,
+    "marketSharePct": 11.8,
+    "marketShareQuarter": "2026 ( YTD )",
+    "afdcLocations": 14368,
+    "afdcLevel2": 30443,
+    "afdcDcFast": 9499,
+    "afdcKw": 618606,
+    "afdcKwCoveragePct": 90.8
+  },
+  "data": {
+    "transportCanada": {
+      "updated": "September 2026",
+      "kpis": {
+        "totalEvs": 1134794,
+        "bevs": 798499,
+        "phevs": 335935,
+        "totalChargers": 40119,
+        "level2": 31293,
+        "level3": 8826,
+        "evPerCharger": 27,
+        "fcevs": 360
+      },
+      "marketShare": [
+        {
+          "period": "2019",
+          "bev": 2,
+          "phev": 1.1,
+          "fcev": 0,
+          "total": 3.1
+        },
+        {
+          "period": "2020",
+          "bev": 2.7,
+          "phev": 1.1,
+          "fcev": 0,
+          "total": 3.8
+        },
+        {
+          "period": "2021",
+          "bev": 3.8,
+          "phev": 1.8,
+          "fcev": 0,
+          "total": 5.6
+        },
+        {
+          "period": "2022",
+          "bev": 7,
+          "phev": 1.9,
+          "fcev": 0,
+          "total": 8.9
+        },
+        {
+          "period": "2023",
+          "bev": 8.8,
+          "phev": 2.8,
+          "fcev": 0,
+          "total": 11.6
+        },
+        {
+          "period": "2024",
+          "bev": 11.4,
+          "phev": 3.9,
+          "fcev": 0,
+          "total": 15.4
+        },
+        {
+          "period": "2025",
+          "bev": 6.7,
+          "phev": 3.6,
+          "fcev": 0,
+          "total": 10.3
+        },
+        {
+          "period": "2026 ( YTD )",
+          "bev": 8.2,
+          "phev": 3.6,
+          "fcev": 0,
+          "total": 11.8
+        }
+      ],
+      "fleet": [
+        {
+          "category": "Light-duty BEVs",
+          "count": 798499,
+          "sharePct": 2.9
+        },
+        {
+          "category": "Light-duty PHEVs",
+          "count": 335935,
+          "sharePct": 1.2
+        },
+        {
+          "category": "Light-duty FCEVs",
+          "count": 349,
+          "sharePct": 0
+        },
+        {
+          "category": "All light-duty vehicles",
+          "count": 26968378,
+          "sharePct": 100
+        },
+        {
+          "category": "Medium and heavy-duty BEVs",
+          "count": 12202,
+          "sharePct": 0.5
+        },
+        {
+          "category": "Medium and heavy-duty FCEVs",
+          "count": 11,
+          "sharePct": 0
+        },
+        {
+          "category": "All medium- and heavy-duty vehicles",
+          "count": 2689972,
+          "sharePct": 100
+        }
+      ],
+      "provinces": [
+        {
+          "province": "Newfoundland and Labrador",
+          "evPerCharger": 17,
+          "totalChargers": 230,
+          "totalEvs": 3959
+        },
+        {
+          "province": "Prince Edward Island",
+          "evPerCharger": 10,
+          "totalChargers": 334,
+          "totalEvs": 3471
+        },
+        {
+          "province": "Nova Scotia",
+          "evPerCharger": 20,
+          "totalChargers": 670,
+          "totalEvs": 13350
+        },
+        {
+          "province": "New Brunswick",
+          "evPerCharger": 19,
+          "totalChargers": 539,
+          "totalEvs": 10144
+        },
+        {
+          "province": "Quebec",
+          "evPerCharger": 37,
+          "totalChargers": 13490,
+          "totalEvs": 493710
+        },
+        {
+          "province": "Ontario",
+          "evPerCharger": 22,
+          "totalChargers": 13694,
+          "totalEvs": 294794
+        },
+        {
+          "province": "Manitoba",
+          "evPerCharger": 22,
+          "totalChargers": 576,
+          "totalEvs": 12560
+        },
+        {
+          "province": "Saskatchewan",
+          "evPerCharger": 16,
+          "totalChargers": 405,
+          "totalEvs": 6614
+        },
+        {
+          "province": "Alberta",
+          "evPerCharger": 21,
+          "totalChargers": 2121,
+          "totalEvs": 45263
+        },
+        {
+          "province": "British Columbia",
+          "evPerCharger": 31,
+          "totalChargers": 8027,
+          "totalEvs": 249834
+        },
+        {
+          "province": "Yukon",
+          "evPerCharger": 11,
+          "totalChargers": 55,
+          "totalEvs": 588
+        },
+        {
+          "province": "Northwest Territories",
+          "evPerCharger": 6,
+          "totalChargers": 23,
+          "totalEvs": 134
+        },
+        {
+          "province": "Nunavut",
+          "evPerCharger": null,
+          "totalChargers": 0,
+          "totalEvs": 13
+        }
+      ],
+      "chargerGrowth": [
+        {
+          "period": "2017",
+          "level2": 2054,
+          "level3": 455
+        },
+        {
+          "period": "2018",
+          "level2": 6359,
+          "level3": 835
+        },
+        {
+          "period": "2019",
+          "level2": 9502,
+          "level3": 1579
+        },
+        {
+          "period": "2020",
+          "level2": 9972,
+          "level3": 2202
+        },
+        {
+          "period": "2021",
+          "level2": 12169,
+          "level3": 3048
+        },
+        {
+          "period": "2022",
+          "level2": 15412,
+          "level3": 3656
+        },
+        {
+          "period": "2023",
+          "level2": 21095,
+          "level3": 4718
+        },
+        {
+          "period": "2024",
+          "level2": 26205,
+          "level3": 6093
+        },
+        {
+          "period": "2025",
+          "level2": 30289,
+          "level3": 8075
+        },
+        {
+          "period": "June 2026",
+          "level2": 31293,
+          "level3": 8826
+        }
+      ],
+      "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/canada-electric-vehicle-dashboard"
+    },
+    "afdc": {
+      "source": "US DOE Alternative Fuels Data Center (covers Canada)",
+      "flavor": "units",
+      "stationCount": 14368,
+      "rawRowCount": 39956,
+      "headerLine": "Fuel Type Code,Station Name,Street Address,Intersection Directions,City,State,ZIP,Plus4,Station Phone,Status Code,Expected Date,Groups With Access Code,Access Days Time,Cards Accepted,BD Blends,NG Fill Type Code,NG PSI,EV Level1 EVSE Num,EV Level2 EVSE Num,EV DC Fast Count,EV Other Info,EV Network,EV Network Web,Geocode Status,Latitude,Longitude,Date Last Confirmed,ID,Updated At,Owner Type Code,Fe",
+      "totalLocations": 14368,
+      "level1Units": 14,
+      "level2Units": 30443,
+      "dcFastUnits": 9499,
+      "totalKw": 618606,
+      "kwConnectorColumns": 5,
+      "kwColumnNames": [
+        "EV J1772 Power Output (kW)",
+        "EV CCS Power Output (kW)",
+        "EV CHAdeMO Power Output (kW)",
+        "EV J3400 Power Output (kW)",
+        "EV J3271 Power Output (kW)"
+      ],
+      "unitsReportingKw": 36053,
+      "unitKwCoveragePct": 90.2,
+      "stationsReportingKw": 13039,
+      "kwCoveragePct": 90.8,
+      "byProvince": [
+        {
+          "province": "Quebec",
+          "level2": 10956,
+          "dcFast": 3139,
+          "kw": 221266
+        },
+        {
+          "province": "Ontario",
+          "level2": 10398,
+          "dcFast": 2498,
+          "kw": 145871
+        },
+        {
+          "province": "British Columbia",
+          "level2": 5024,
+          "dcFast": 2535,
+          "kw": 146746
+        },
+        {
+          "province": "Alberta",
+          "level2": 1763,
+          "dcFast": 495,
+          "kw": 35159
+        },
+        {
+          "province": "Nova Scotia",
+          "level2": 528,
+          "dcFast": 160,
+          "kw": 13478
+        },
+        {
+          "province": "Manitoba",
+          "level2": 471,
+          "dcFast": 136,
+          "kw": 12619
+        },
+        {
+          "province": "New Brunswick",
+          "level2": 401,
+          "dcFast": 199,
+          "kw": 14097
+        },
+        {
+          "province": "Prince Edward Island",
+          "level2": 393,
+          "dcFast": 27,
+          "kw": 2376
+        },
+        {
+          "province": "Saskatchewan",
+          "level2": 216,
+          "dcFast": 194,
+          "kw": 14219
+        },
+        {
+          "province": "Newfoundland and Labrador",
+          "level2": 226,
+          "dcFast": 82,
+          "kw": 9381
+        },
+        {
+          "province": "Yukon",
+          "level2": 49,
+          "dcFast": 23,
+          "kw": 2094
+        },
+        {
+          "province": "Northwest Territories",
+          "level2": 18,
+          "dcFast": 11,
+          "kw": 1300
+        }
+      ],
+      "topNetworks": [
+        {
+          "network": "ChargePoint Network",
+          "count": 3860
+        },
+        {
+          "network": "FLO",
+          "count": 3528
+        },
+        {
+          "network": "Circuit électrique",
+          "count": 3150
+        },
+        {
+          "network": "Non-Networked",
+          "count": 1425
+        },
+        {
+          "network": "SWTCH",
+          "count": 471
+        },
+        {
+          "network": "Tesla Destination",
+          "count": 408
+        },
+        {
+          "network": "Tesla",
+          "count": 299
+        },
+        {
+          "network": "CHARGELAB",
+          "count": 236
+        },
+        {
+          "network": "BCHYDRO",
+          "count": 190
+        },
+        {
+          "network": "eCharge Network",
+          "count": 111
+        }
+      ],
+      "url": "https://afdc.energy.gov/stations/states",
+      "downloadedVia": "fetch",
+      "lastUpdated": "2026-12-01T04:39:06Z"
+    }
+  }
+}
